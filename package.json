@@ -1,0 +1,9 @@
+{
+  "name": "ashbyhq-jobs-scraper",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Node.js client example for the AshbyHQ Jobs & Hiring Companies B2B Lead Extractor on Apify.",
+  "dependencies": {
+    "apify-client": "^2.11.0"
+  }
+}
